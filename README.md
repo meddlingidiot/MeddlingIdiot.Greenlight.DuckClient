@@ -61,6 +61,9 @@ Everything else lives on the mascot in the notification area:
 - **Move and resize him…** — the mode above.
 - **How big**, **How much glow**, **How solid** — the ordinary sizes, and how much light he
   throws onto the wallpaper.
+- **Fades when the mouse is over it** — he all but disappears while the pointer is on him, so
+  you can get at whatever he is sitting on. Off to begin with, and never while you are moving
+  him; clicks go through either way.
 - **Where he may stand** — the work area, or the whole screen including the taskbar.
 - **Dark disc behind him** — the disc he floats on. On by default: a yellow duck laid straight
   over a photograph is unreadable, and the disc is what stops the wallpaper deciding whether

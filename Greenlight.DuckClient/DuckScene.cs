@@ -607,6 +607,12 @@ public sealed class DuckScene
     /// would be the single most annoying bug this thing could have. The balloon is not in here
     /// at all: it is never on screen in edit mode, and it would be a moving target if it were.
     /// </remarks>
+    /// <summary>
+    /// Whether the mouse is on the duck, for fading out of its way: the same box edit mode
+    /// lets you grab, and not the balloon, which comes and goes.
+    /// </summary>
+    public bool IsUnder(ScenePoint point) => Measure().Box.Contains(point);
+
     public DuckGrip HitTest(ScenePoint point)
     {
         var layout = Measure();

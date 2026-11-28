@@ -103,6 +103,14 @@ public sealed class DuckConfig
     public double Opacity { get; set; } = 1.0;
 
     /// <summary>
+    /// Fade almost to nothing while the mouse is over the duck, to get at the window or icons behind him.
+    /// Off by default, as in SystemStrip and Cars: a duck that vanishes whenever the pointer
+    /// passes reads as a duck that keeps disappearing. Clicks go through either way, and it
+    /// never fades while it is being moved.
+    /// </summary>
+    public bool FadeUnderMouse { get; set; }
+
+    /// <summary>
     /// How far the halo reaches, as a multiple of the ordinary reach. Low is a flat sticker;
     /// high is the duck lighting up the wallpaper around him.
     /// </summary>
@@ -222,6 +230,7 @@ public sealed class DuckConfig
         WhenRed = other.WhenRed;
         Area = other.Area;
         Opacity = other.Opacity;
+        FadeUnderMouse = other.FadeUnderMouse;
         Glow = other.Glow;
         ShowDisc = other.ShowDisc;
         ShowWhenOff = other.ShowWhenOff;
